@@ -43,9 +43,7 @@ public class RegisterPage {
     }
 
     public RegisterPage enterUserName() {
-
         userNameField.setValue(generatedUserName);
-
         System.out.println("UserName "+generatedUserName);
         return this;
     }
