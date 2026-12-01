@@ -3,6 +3,7 @@ package core;
 
 import com.codeborne.selenide.Configuration;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.BeforeEach;
 
 public abstract class BaseTest {
     @BeforeAll
@@ -13,6 +14,7 @@ public abstract class BaseTest {
         Configuration.holdBrowserOpen = true;
         Configuration.timeout = 5000;
     }
+@BeforeEach
     public void loginBeforeEachTest(){
         AuthHelper.loginWithCashedCookies();
     }
